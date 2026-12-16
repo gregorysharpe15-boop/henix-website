@@ -303,6 +303,8 @@ footer{background:var(--dark-deep);color:var(--on-dark-soft);padding-block:36px 
 .inside-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;}
 .inside-grid img,.inside-grid video{width:100%;height:520px;object-fit:cover;border-radius:18px;box-shadow:var(--shadow);display:block;background:#222;}
 @media (max-width:760px){.inside-grid{grid-template-columns:1fr;}.inside-grid img,.inside-grid video{height:420px;}}
+.inside-grid video.reel{object-fit:contain;background:#111;}
+@media (max-width:760px){.inside-grid video.reel{height:auto;aspect-ratio:9/16;max-height:85vh;}}
 .night{background:var(--bg);}
 .night-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start;}
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;}
@@ -479,12 +481,12 @@ footer{background:var(--dark-deep);color:var(--on-dark-soft);padding-block:36px 
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow-plain">Inside a circle</span>
-        <h2>Tuesday 17 November, International Men&rsquo;s Day week</h2>
-        <p>Low light, blankets, eyes closed. Phones away. This is what 75 minutes off looks like.</p>
+        <h2>Tuesday 15 December: Riq&rsquo;s Sound Meditation</h2>
+        <p>Lots of new faces, a few regulars, and Riq sending us into Christmas with singing bowls, gong and ocean drum. Phones away. This is what 75 minutes off looks like. Tap the video for sound.</p>
       </div>
       <div class="inside-grid">
-        <img loading="lazy" src="assets/circle-17nov.jpg" alt="Men lying under blankets during the sound meditation at a HeNix circle, Salt Studios">
-        <video src="assets/circle-17nov-pan.mp4" poster="assets/circle-17nov-pan.jpg" autoplay muted loop playsinline preload="none" aria-label="The room during the closing meditation at a HeNix circle"></video>
+        <img loading="lazy" src="media/circle-15dec/photo-2.jpg" alt="The circle set up at Salt Studios with cushions, singing bowls and a gong before the HeNix circle on 15 December">
+        <video class="reel" src="media/circle-15dec/henix-circle-15dec-web.mp4" poster="media/circle-15dec/henix-circle-15dec-poster.jpg" autoplay muted loop playsinline controls preload="metadata" aria-label="Highlights from the HeNix circle on 15 December with Riq's Sound Meditation"></video>
       </div>
     </div>
   </section>
